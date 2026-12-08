@@ -1,0 +1,5 @@
+variant,n_features,changes,single_timestamp_segments,classes,ari_vs_base
+base,10,5287,289,9,1.0
+without_velocities,8,3657,388,9,0.7936291891430571
+without_pressure,9,5465,304,9,0.8986029879353823
+with_rolling,12,5373,324,9,0.7919855429163819
